@@ -144,10 +144,10 @@ Flask Dashboard 顯示
 ## YOLO 辨識結果
 ![YOLO辨識結果](image/RESULT.jpg)
 ## Dashboard 網站畫面
-![網站畫面1](image/flask01.png)
-![網站畫面2](image/flask02.png)
-![網站畫面3](image/flask03.png)
-![網站畫面4](image/flask04.png)
+
+![01](image/flask01.jpg)
+
+![02](image/flask02.jpg)
 
 # 📈 未來可擴充方向
 
